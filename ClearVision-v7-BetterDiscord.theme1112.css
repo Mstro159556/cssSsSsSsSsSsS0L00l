@@ -1,0 +1,114 @@
+/*
+ * @name ClearVision Ultra — Crystal Clear Edition
+ * @author ClearVision Team + Enhanced
+ * @version 8.2
+ * @description A modern, clean Discord theme — high contrast, crystal clear readability, no blur.
+ */
+
+/* IMPORT CSS */
+@import url("https://clearvision.github.io/ClearVision-v7/main.css");
+@import url("https://clearvision.github.io/ClearVision-v7/betterdiscord.css");
+
+:root {
+  /* BRAND COLORS */
+  --main-color: #4dabf7;
+  --hover-color: #1c7ed6;
+  --success-color: #37b24d;
+  --danger-color: #f03e3e;
+
+  /* STATUS COLORS */
+  --online-color: #37b24d;
+  --idle-color: #f59f00;
+  --dnd-color: #f03e3e;
+  --streaming-color: #7048e8;
+  --offline-color: #868e96;
+
+  /* APP BACKGROUND */
+  --background-image: url(https://clearvision.github.io/images/backgrounds/space.jpg);
+  --background-position: center;
+  --background-size: cover;
+  --background-attachment: fixed;
+  --background-filter: brightness(0.9);
+
+  /* USER POPOUT & MODAL */
+  --user-popout-image: none;
+  --user-modal-image: none;
+
+  /* HOME ICON */
+  --home-icon: url(https://clearvision.github.io/icons/discord.svg);
+  --home-size: cover;
+
+  /* FONTS */
+  --main-font: "MergedFont", "gg sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --code-font: Consolas, monospace;
+  --emoji-font: "EmojiFont", "Segoe UI Emoji", "Apple Color Emoji", sans-serif;
+
+  /* CLEAN CRYSTAL COLORS */
+  --cv-ultra-glass: rgba(20, 20, 28, 0.8);
+  --cv-ultra-glass-strong: rgba(20, 20, 28, 0.95);
+  --cv-glow: 0 0 10px rgba(77, 171, 247, 0.7);
+}
+
+/* DARK THEME */
+:is(.theme-dark, .theme-light .theme-dark) {
+  --background-shading: rgba(0, 0, 0, 0.7);
+  --card-shading: rgba(0, 0, 0, 0.6);
+  --popout-shading: rgba(0, 0, 0, 0.8);
+  --modal-shading: rgba(0, 0, 0, 0.75);
+  --input-shading: rgba(255, 255, 255, 0.1);
+  --normal-text: #ffffff;
+  --muted-text: #c0c0c8;
+}
+
+/* CLEAN PANELS */
+[class*="container" i],
+[class*="content" i],
+[class*="sidebar" i],
+[class*="chat" i],
+[class*="members" i],
+[class*="panels" i],
+[class*="header" i],
+[class*="footer" i] {
+  background: var(--cv-ultra-glass) !important;
+  backdrop-filter: none !important;
+  border-radius: 12px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05), 0 0 10px rgba(77, 171, 247, 0.2);
+}
+
+/* POPUPS & MODALS */
+[class*="popout" i],
+[class*="modal" i] {
+  background: var(--cv-ultra-glass-strong) !important;
+  backdrop-filter: none !important;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6), 0 0 12px rgba(77, 171, 247, 0.4);
+}
+
+/* BUTTONS */
+.button-38aScr, .button-3bklZh {
+  border-radius: 10px !important;
+  transition: all 0.2s ease;
+  background: linear-gradient(135deg, var(--main-color), var(--hover-color));
+  color: #fff !important;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+.button-38aScr:hover, .button-3bklZh:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4), 0 0 8px rgba(77, 171, 247, 0.8);
+}
+
+/* CHANNEL HIGHLIGHT */
+.containerDefault-3tr_sE:hover .name-3Vmqxm,
+.selected-1Drb7Z .name-3Vmqxm {
+  color: var(--main-color) !important;
+  font-weight: 600;
+  text-shadow: 0 0 6px rgba(77, 171, 247, 0.9);
+}
+
+/* BADGES */
+.badge-3k1h8X {
+  border-radius: 4px;
+  font-weight: 600;
+  box-shadow: 0 0 6px rgba(77, 171, 247, 0.7);
+}
